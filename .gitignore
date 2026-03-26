@@ -1,0 +1,93 @@
+# This file tells Git which files/folders to ignore in the Aradhya-Studio repository
+
+# ===== UNITY GENERATED FILES =====
+/[Ll]ibrary/
+/[Ll]ogs/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Cc]ache/
+/[Ss]treamingAssets/
+/[Tt]emp/
+/[Oo]pened/
+
+# ===== VISUAL STUDIO / JETBRAINS RIDER =====
+.vs/
+.vscode/
+*.suo
+*.user
+*.sln.iml
+*.VC.db
+.idea/
+*.swp
+*.swo
+
+# ===== MACOS =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# ===== WINDOWS =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===== RIDER SPECIFIC =====
+.idea/
+*.sln.iml
+
+# ===== VSCODE SPECIFIC =====
+.vscode/
+*.code-workspace
+
+# ===== LARGE MEDIA FILES (use Git LFS instead) =====
+*.mp4
+*.mov
+*.avi
+*.flv
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.aac
+*.psd
+*.fbx
+*.blend
+*.blend1
+*.blend2
+
+# ===== BACKUP FILES =====
+*.bak
+*.backup
+*.old
+*~
+
+# ===== ENVIRONMENT VARIABLES =====
+.env
+.env.local
+config.local.json
+
+# ===== GAME-SPECIFIC =====
+*.apk
+*.ipa
+*.exe
+*.app
+
+# ===== TEMPORARY BUILD ARTIFACTS =====
+**/bin/
+**/obj/
+**/.gradle/
+local.properties
+gradle-wrapper.jar
+
+# ===== SCENE LOCK FILES =====
+*.sceneEvict
+
+# Keep important folders
+!Assets/
+!ProjectSettings/
+!Packages/
